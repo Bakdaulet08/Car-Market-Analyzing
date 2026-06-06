@@ -70,4 +70,7 @@ Data was scraped from a real Kazakhstani used car marketplace using Python.
 - **DAX** — calculated measures and KPIs
 - **Power Query** — final data shaping before load
 
-## Files
+
+Author
+## Bakdaulet Zheksen
+Built as a data analytics portfolio project using real car listing data scraped from a Kazakhstani used car marketplace. For educational purposes only!
