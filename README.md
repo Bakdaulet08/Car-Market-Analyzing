@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing the used car market in Kazakhstan, built with real data scraped from a local car listing website.
 
-## LINK TO [DASHBOARD]([https://твоя-ссылка-сюда](https://app.powerbi.com/view?r=eyJrIjoiZDgxZDQ1MzEtOTEwNC00ZmI3LTkzOTctODI2OGM3ZjBiZmEwIiwidCI6IjM0N2ZkODlmLTY5NmEtNDljYS05ZjhiLTk3MjRmNTc1MDQ3MSIsImMiOjl9&pageName=fe11700380bc218779aa)
+## Link Tj [Dashboard]([https://твоя-ссылка-сюда](https://app.powerbi.com/view?r=eyJrIjoiZDgxZDQ1MzEtOTEwNC00ZmI3LTkzOTctODI2OGM3ZjBiZmEwIiwidCI6IjM0N2ZkODlmLTY5NmEtNDljYS05ZjhiLTk3MjRmNTc1MDQ3MSIsImMiOjl9&pageName=fe11700380bc218779aa)
 
 ## Pages
 
