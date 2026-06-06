@@ -26,8 +26,8 @@ Total: **2,000 cars** collected from a real Kazakhstani car listing website
 
 | Segment | Count | Description |
 |---------|-------|-------------|
-| Budget cars | 500 | Low price range, older models |
-| Popular/Best-selling | 1,000 | High demand, frequently listed models |
+| New cars | 500 | Low price range, older models |
+| Popular/Best-selling Budget | 1,000 | High demand, frequently listed models |
 | Random sample | 500 | Random listings for market diversity |
 
 ### Attributes collected
